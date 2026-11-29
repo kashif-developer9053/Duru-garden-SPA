@@ -1,23 +1,11 @@
-import { Cormorant, Manrope } from "next/font/google";
+import "./fonts.css";
 import "./globals.css";
 import Providers from "@/components/layout/Providers";
 import Nav from "@/components/layout/Nav";
 import Footer from "@/components/layout/Footer";
 
-const serif = Cormorant({
-  subsets: ["latin", "latin-ext"],
-  weight: ["300", "400", "500", "600"],
-  style: ["normal", "italic"],
-  variable: "--font-cormorant",
-  display: "swap",
-});
-
-const sans = Manrope({
-  subsets: ["latin", "latin-ext"],
-  weight: ["400", "500", "600"],
-  variable: "--font-manrope",
-  display: "swap",
-});
+// Fonts are self-hosted (app/fonts.css + public/fonts) so builds never
+// depend on reaching Google Fonts.
 
 export const metadata = {
   title: {
@@ -40,7 +28,11 @@ export const viewport = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="tr" className={`${serif.variable} ${sans.variable}`}>
+    <html lang="tr">
+      <head>
+        <link rel="preload" href="/fonts/cormorant-normal-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        <link rel="preload" href="/fonts/manrope-normal-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+      </head>
       <body className="min-h-screen">
         <a
           href="#icerik"

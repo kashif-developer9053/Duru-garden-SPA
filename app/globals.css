@@ -11,8 +11,8 @@
   /* Darker gold for small text on parchment (AA contrast) */
   --color-bronze: #7a6545;
 
-  --font-serif: var(--font-cormorant), "Cormorant Garamond", "Times New Roman", serif;
-  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant", "Cormorant Garamond", "Times New Roman", serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
 
   --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-drift: cubic-bezier(0.65, 0, 0.35, 1);

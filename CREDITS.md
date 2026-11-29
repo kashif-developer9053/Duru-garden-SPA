@@ -33,3 +33,7 @@ All photographs are free-to-use images from [Unsplash](https://unsplash.com/lice
 | `stone-bath.jpg` | Unsplash — https://images.unsplash.com/photo-1507652313519-d4e9174996dd |
 | `stones-hand.jpg` | Unsplash — https://images.unsplash.com/photo-1610402601271-5b4bd5b3eba4 |
 | `warm-massage.jpg` | Pexels — https://www.pexels.com/photo/5240696/ |
+
+## Fonts
+
+Cormorant and Manrope are self-hosted from `public/fonts/` (variable woff2, latin + latin-ext subsets, downloaded from Google Fonts). Both are licensed under the SIL Open Font License 1.1 — see `public/fonts/cormorant-OFL.txt` and `public/fonts/manrope-OFL.txt`.
